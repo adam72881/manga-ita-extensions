@@ -1,5 +1,11 @@
 # Novità
 
+## Manga Ball ITA 1.6.1
+
+- Nuova estensione **Manga Ball ITA** (`eu.kanade.tachiyomi.extension.it.mangaballita`), basata su Manga Ball di Keiyoushi e solo in italiano: mostra i capitoli in italiano (`it`, `it-it`).
+- Trama tradotta automaticamente in italiano nella scheda del manga: si traduce solo la sinossi, i nomi alternativi restano com'erano. Se la traduzione non riesce resta la trama originale.
+- Filtri, generi/tag, etichetta «Nomi alternativi» e impostazioni in italiano; i valori inviati al server di Manga Ball non cambiano.
+
 ## Hentai Zone 1.6.13
 
 - Corretto l'errore **«Something went wrong»** scorrendo **Popolari** con alcuni tag o categorie (per esempio «esibizionista»): quando il sito aveva un numero dispari di pagine, l'ultima pagina richiesta non esisteva. Ora la lista finisce normalmente.
