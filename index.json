@@ -69,6 +69,27 @@
             "homeUrl": "https://hentaizone.me"
           }
         ]
+      },
+      {
+        "name": "Manga Ball ITA",
+        "packageName": "eu.kanade.tachiyomi.extension.it.mangaballita",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/adam72881/manga-ita-extensions/repo/apk/tachiyomi-it.mangaballita-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/adam72881/manga-ita-extensions/repo/icon/eu.kanade.tachiyomi.extension.it.mangaballita.png",
+          "jarUrl": "https://raw.githubusercontent.com/adam72881/manga-ita-extensions/repo/jar/tachiyomi-it.mangaballita-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3872592897763944490",
+            "name": "Manga Ball ITA",
+            "language": "it",
+            "homeUrl": "https://mangaball.net"
+          }
+        ]
       }
     ]
   }
