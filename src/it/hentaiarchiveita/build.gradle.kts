@@ -5,20 +5,18 @@ plugins {
 }
 
 keiyoushi {
-    name = "Manga Ball ITA"
-    pkgName = "it.mangaballita"
-    versionCode = 1
-    contentWarning = ContentWarning.MIXED
+    name = "Hentai Archive"
+    versionCode = 7
+    contentWarning = ContentWarning.NSFW
+    libVersion = "1.6"
 
     source {
+        name = "Hentai Archive"
         lang = "it"
-        baseUrl = "https://mangaball.net"
+        baseUrl = "https://membri.premium-archive.com"
     }
 
     deeplink {
-        host("mangaball.com")
-        host("mangaball.net")
-        path("/title-detail/..*")
-        path("/chapter-detail/..*")
+        path("/..*")
     }
 }
